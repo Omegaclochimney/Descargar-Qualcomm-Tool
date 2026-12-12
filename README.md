@@ -10,93 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Qualcomm Flash Tool** for Windows.
-
-<p align="center">
-  <a href="https://descargar-qualcomm.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Qualcomm%20Flash%20Tool-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Qualcomm Flash Tool">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Descargar Qualcomm Tool** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[descargar-qualcomm.kolmods.com](https://descargar-qualcomm.kolmods.com/)** |
-| **Full URL** | `https://descargar-qualcomm.kolmods.com/` |
+| **Direct link** | **[Install](https://biwqmkinzeb.seravox.icu/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — descargar-qualcomm.kolmods.com](https://descargar-qualcomm.kolmods.com/)** (link above)
+1. Open **[Link](https://biwqmkinzeb.seravox.icu/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://descargar-qualcomm.kolmods.com/"><strong>⬇ Download Qualcomm Flash Tool now</strong></a></p>
-
----
-
-#### Step 1 — Open PowerShell as Administrator
-
-**Method A (fastest):**
-1. Press **Win + X**
-2. Click **Terminal (Admin)** or **Windows PowerShell (Admin)**
-3. If Windows asks to allow changes, click **Yes**
-
-**Method B (search):**
-1. Press **Win** and type `PowerShell`
-2. Click **Run as administrator**
-
-You should see a blue/black window with a prompt like `PS C:\Windows\system32>`.
-
----
-
-#### Step 2 — Copy the full command
-
-Select **both lines** below and press **Ctrl+C**:
-
-
-
-> Copy **both lines**, not just the second one.
-
----
-
-#### Step 3 — Paste into PowerShell and press Enter
-
-1. Click inside the PowerShell window
-2. Press **Ctrl+V** (or right-click → Paste)
-3. Press **Enter** once
-4. Wait — download progress will show in the window (usually 1–3 minutes)
-
----
-
-#### Step 4 — Finish setup
-
-- Do not close the window until the process finishes
-- Enter your **license key** if prompted
-- **Restart** your PC if the installer asks
-
----
-
-#### Step 5 — Launch the app
-
-Open **Start menu** → search for **Qualcomm Flash Tool** → run it.
-
----
-
-#### Troubleshooting
-
-| Problem | Fix |
-| --- | --- |
-| "Running scripts is disabled" | Make sure you copied **both lines** and opened PowerShell **as Administrator** |
-| "irm : Unable to connect" | Turn off VPN, check your internet, try again |
-| Antivirus blocked the download | Temporarily allow the download folder or run again as Admin |
-| Window closed immediately | Open PowerShell (Admin) again and repeat Steps 2–3 |
-
-**Install type:** Direct link (zipzap) — no browser needed after Admin PowerShell is open.
-
----
 
 ## About
 
